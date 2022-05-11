@@ -52,3 +52,22 @@ Workflow can be paused/resumed/terminated though UI itself.
 * Once tasks are done we should create a workflow which will be executed in the conductor. There are many conditions like WHILE/CONDITION/SWITCH/DO-WHILE/FORK/JOIN etc. which can be used on different business cases. 
 * It uses java 11 or higher version
 
+Install Workflow conductor in your local visit official page below 
+https://netflix.github.io/conductor/server/
+
+Or you can install from below github repository as well 
+https://repo1.maven.org/maven2/com/netflix/conductor/conductor-server/3.7.2/conductor-server-3.7.2-boot.jar
+
+once this jar is downloaded to your local just run this as service 
+java -jar conductor-server-3.7.2-boot.jar
+
+and then run below command to run UI 
+yarn clean 
+yarn run start 
+
+if yarn is not installed then you need to follow below link for the same 
+
+Prerequisites
+1. JDK 11 or greater
+1. Node for building and running UI. Install from https://nodejs.org/en/download/package-manager/
+1. Yarn for building and running UI. https://classic.yarnpkg.com/en/docs/install.
