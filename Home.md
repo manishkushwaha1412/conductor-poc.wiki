@@ -47,7 +47,7 @@ Workflow can be paused/resumed/terminated though UI itself.
 * As of now its open now restriction as security is not there, we need to add the same to restrict. Only valid users should be able to execute API/ operate though UI.
 * Should work on the logging part as well in order to get each payload on the log. 
 
-**Prerequisites **
+**Prerequisites**
 * We should identify tasks and each task will be associated with microservices 
 * Once tasks are done we should create a workflow which will be executed in the conductor. There are many conditions like WHILE/CONDITION/SWITCH/DO-WHILE/FORK/JOIN etc. which can be used on different business cases. 
 * It uses java 11 or higher version
